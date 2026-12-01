@@ -7,7 +7,7 @@ editLink: false
 > 本页由 `npm run api:sync` 生成，请勿手动修改。
 
 - 服务注册名：`transfer-service`
-- 源码：[ScienceCommunity · d10e11a](https://github.com/future-alisa/ScienceCommunity/tree/d10e11afb91e40a99457b91958a382b4015ef1e9)
+- 源码：[ScienceCommunity · a69bd31](https://github.com/future-alisa/ScienceCommunity/tree/a69bd3169d68581e217d050c767548bc57dc9cb4)
 - servlet context-path：`/`
 - 路径组合数：2
 
@@ -17,5 +17,5 @@ editLink: false
 
 | HTTP | 服务 HTTP 路径 | 控制器方法 |
 | --- | --- | --- |
-| `GET` | `/api/users/groups/{username}` | [getUserGroups](https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L23) |
-| `GET` | `/api/users/online` | [getOnlineUsers](https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L18) |
+| `GET` | `/api/users/groups/{username}` | [getUserGroups](https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L23) |
+| `GET` | `/api/users/online` | [getOnlineUsers](https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L18) |

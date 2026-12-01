@@ -33,14 +33,14 @@
     {
       "service": "community-service",
       "repository": "https://github.com/future-alisa/ScienceCommunity",
-      "revision": "d10e11afb91e40a99457b91958a382b4015ef1e9",
-      "localChanges": true,
-      "endpointCount": 87
+      "revision": "a69bd3169d68581e217d050c767548bc57dc9cb4",
+      "localChanges": false,
+      "endpointCount": 98
     },
     {
       "service": "transfer-service",
       "repository": "https://github.com/future-alisa/ScienceCommunity",
-      "revision": "d10e11afb91e40a99457b91958a382b4015ef1e9",
+      "revision": "a69bd3169d68581e217d050c767548bc57dc9cb4",
       "localChanges": false,
       "endpointCount": 2
     }
@@ -943,7 +943,7 @@
       "path": "/community/category/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L42",
       "service": "community-service"
     },
     {
@@ -953,7 +953,7 @@
       "path": "/community/category/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L36",
       "service": "community-service"
     },
     {
@@ -963,7 +963,7 @@
       "path": "/community/category/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L18",
       "service": "community-service"
     },
     {
@@ -973,7 +973,7 @@
       "path": "/community/category/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L30",
       "service": "community-service"
     },
     {
@@ -983,7 +983,7 @@
       "path": "/community/category/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CategoryController.java#L24",
       "service": "community-service"
     },
     {
@@ -993,7 +993,7 @@
       "path": "/community/channel/batch-delete",
       "condition": "",
       "line": 59,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L59",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L59",
       "service": "community-service"
     },
     {
@@ -1003,7 +1003,7 @@
       "path": "/community/channel/batch-upsert",
       "condition": "",
       "line": 53,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L53",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L53",
       "service": "community-service"
     },
     {
@@ -1013,7 +1013,7 @@
       "path": "/community/channel/getAll",
       "condition": "",
       "line": 29,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L29",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L29",
       "service": "community-service"
     },
     {
@@ -1023,7 +1023,7 @@
       "path": "/community/channel/getAllByCommunityId",
       "condition": "",
       "line": 35,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L35",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L35",
       "service": "community-service"
     },
     {
@@ -1033,7 +1033,7 @@
       "path": "/community/channel/save",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L18",
       "service": "community-service"
     },
     {
@@ -1043,7 +1043,7 @@
       "path": "/community/channel/upsert",
       "condition": "",
       "line": 47,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L47",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L47",
       "service": "community-service"
     },
     {
@@ -1053,7 +1053,7 @@
       "path": "/community/channel/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L24",
       "service": "community-service"
     },
     {
@@ -1063,7 +1063,7 @@
       "path": "/community/channel/{id}",
       "condition": "",
       "line": 41,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L41",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelController.java#L41",
       "service": "community-service"
     },
     {
@@ -1073,7 +1073,7 @@
       "path": "/community/channel/{channelId}/access",
       "condition": "",
       "line": 15,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L15",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L15",
       "service": "community-service"
     },
     {
@@ -1083,7 +1083,7 @@
       "path": "/community/channel/{channelId}/join",
       "condition": "",
       "line": 19,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L19",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L19",
       "service": "community-service"
     },
     {
@@ -1093,7 +1093,7 @@
       "path": "/community/channel/{channelId}/leave",
       "condition": "",
       "line": 21,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L21",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L21",
       "service": "community-service"
     },
     {
@@ -1103,7 +1103,7 @@
       "path": "/community/channel/{channelId}/messages",
       "condition": "",
       "line": 23,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L23",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L23",
       "service": "community-service"
     },
     {
@@ -1113,7 +1113,7 @@
       "path": "/community/channel/{channelId}/messages",
       "condition": "",
       "line": 28,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L28",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelDiscussionController.java#L28",
       "service": "community-service"
     },
     {
@@ -1123,7 +1123,7 @@
       "path": "/community/channeluser/batch-delete",
       "condition": "",
       "line": 55,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L55",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L55",
       "service": "community-service"
     },
     {
@@ -1133,7 +1133,7 @@
       "path": "/community/channeluser/batch-upsert",
       "condition": "",
       "line": 49,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L49",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L49",
       "service": "community-service"
     },
     {
@@ -1143,7 +1143,7 @@
       "path": "/community/channeluser/getAll",
       "condition": "",
       "line": 25,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L25",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L25",
       "service": "community-service"
     },
     {
@@ -1153,7 +1153,7 @@
       "path": "/community/channeluser/getAllByChannelId",
       "condition": "",
       "line": 31,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L31",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L31",
       "service": "community-service"
     },
     {
@@ -1163,7 +1163,7 @@
       "path": "/community/channeluser/upsert",
       "condition": "",
       "line": 43,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L43",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L43",
       "service": "community-service"
     },
     {
@@ -1173,7 +1173,7 @@
       "path": "/community/channeluser/{id}",
       "condition": "",
       "line": 20,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L20",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L20",
       "service": "community-service"
     },
     {
@@ -1183,7 +1183,7 @@
       "path": "/community/channeluser/{id}",
       "condition": "",
       "line": 37,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L37",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/ChannelUserController.java#L37",
       "service": "community-service"
     },
     {
@@ -1193,7 +1193,7 @@
       "path": "/community/comment/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L42",
       "service": "community-service"
     },
     {
@@ -1203,7 +1203,7 @@
       "path": "/community/comment/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L36",
       "service": "community-service"
     },
     {
@@ -1213,7 +1213,7 @@
       "path": "/community/comment/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L18",
       "service": "community-service"
     },
     {
@@ -1223,7 +1223,7 @@
       "path": "/community/comment/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L30",
       "service": "community-service"
     },
     {
@@ -1233,7 +1233,7 @@
       "path": "/community/comment/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommentController.java#L24",
       "service": "community-service"
     },
     {
@@ -1242,8 +1242,8 @@
       "httpMethod": "DELETE",
       "path": "/community/community/batch-delete",
       "condition": "",
-      "line": 63,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L63",
+      "line": 71,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L71",
       "service": "community-service"
     },
     {
@@ -1252,8 +1252,8 @@
       "httpMethod": "POST",
       "path": "/community/community/batch-upsert",
       "condition": "",
-      "line": 57,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L57",
+      "line": 65,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L65",
       "service": "community-service"
     },
     {
@@ -1262,8 +1262,8 @@
       "httpMethod": "GET",
       "path": "/community/community/getAll",
       "condition": "",
-      "line": 21,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L21",
+      "line": 24,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L24",
       "service": "community-service"
     },
     {
@@ -1272,8 +1272,8 @@
       "httpMethod": "GET",
       "path": "/community/community/getAllByTag/{tagName}",
       "condition": "",
-      "line": 34,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L34",
+      "line": 37,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L37",
       "service": "community-service"
     },
     {
@@ -1282,8 +1282,8 @@
       "httpMethod": "GET",
       "path": "/community/community/getAllByUser",
       "condition": "",
-      "line": 27,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L27",
+      "line": 30,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L30",
       "service": "community-service"
     },
     {
@@ -1292,8 +1292,8 @@
       "httpMethod": "POST",
       "path": "/community/community/upsert",
       "condition": "",
-      "line": 46,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L46",
+      "line": 49,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L49",
       "service": "community-service"
     },
     {
@@ -1302,8 +1302,8 @@
       "httpMethod": "GET",
       "path": "/community/community/{id}",
       "condition": "",
-      "line": 40,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L40",
+      "line": 43,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L43",
       "service": "community-service"
     },
     {
@@ -1312,8 +1312,18 @@
       "httpMethod": "POST",
       "path": "/community/community/{id}/cover",
       "condition": "",
-      "line": 52,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L52",
+      "line": 55,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L55",
+      "service": "community-service"
+    },
+    {
+      "controller": "CommunityController",
+      "handler": "updateTags",
+      "httpMethod": "PUT",
+      "path": "/community/community/{id}/tags",
+      "condition": "",
+      "line": 60,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityController.java#L60",
       "service": "community-service"
     },
     {
@@ -1323,7 +1333,7 @@
       "path": "/community/communityuser/access",
       "condition": "",
       "line": 23,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L23",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L23",
       "service": "community-service"
     },
     {
@@ -1332,8 +1342,8 @@
       "httpMethod": "POST",
       "path": "/community/communityuser/add",
       "condition": "",
-      "line": 45,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L45",
+      "line": 46,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L46",
       "service": "community-service"
     },
     {
@@ -1342,8 +1352,8 @@
       "httpMethod": "DELETE",
       "path": "/community/communityuser/batch-delete",
       "condition": "",
-      "line": 94,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L94",
+      "line": 95,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L95",
       "service": "community-service"
     },
     {
@@ -1352,8 +1362,8 @@
       "httpMethod": "POST",
       "path": "/community/communityuser/batch-upsert",
       "condition": "",
-      "line": 88,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L88",
+      "line": 89,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L89",
       "service": "community-service"
     },
     {
@@ -1362,8 +1372,8 @@
       "httpMethod": "GET",
       "path": "/community/communityuser/getAll",
       "condition": "",
-      "line": 64,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L64",
+      "line": 65,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L65",
       "service": "community-service"
     },
     {
@@ -1372,8 +1382,8 @@
       "httpMethod": "GET",
       "path": "/community/communityuser/getAllByCommunityId",
       "condition": "",
-      "line": 70,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L70",
+      "line": 71,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L71",
       "service": "community-service"
     },
     {
@@ -1382,8 +1392,8 @@
       "httpMethod": "POST",
       "path": "/community/communityuser/join",
       "condition": "",
-      "line": 40,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L40",
+      "line": 41,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L41",
       "service": "community-service"
     },
     {
@@ -1392,8 +1402,8 @@
       "httpMethod": "GET",
       "path": "/community/communityuser/roles",
       "condition": "",
-      "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L30",
+      "line": 31,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L31",
       "service": "community-service"
     },
     {
@@ -1402,8 +1412,8 @@
       "httpMethod": "POST",
       "path": "/community/communityuser/upsert",
       "condition": "",
-      "line": 82,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L82",
+      "line": 83,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L83",
       "service": "community-service"
     },
     {
@@ -1412,8 +1422,8 @@
       "httpMethod": "DELETE",
       "path": "/community/communityuser/{id}",
       "condition": "",
-      "line": 59,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L59",
+      "line": 60,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L60",
       "service": "community-service"
     },
     {
@@ -1422,8 +1432,8 @@
       "httpMethod": "GET",
       "path": "/community/communityuser/{id}",
       "condition": "",
-      "line": 76,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L76",
+      "line": 77,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/CommunityUserController.java#L77",
       "service": "community-service"
     },
     {
@@ -1432,8 +1442,8 @@
       "httpMethod": "DELETE",
       "path": "/community/document/batch-delete",
       "condition": "",
-      "line": 60,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L60",
+      "line": 65,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L65",
       "service": "community-service"
     },
     {
@@ -1442,8 +1452,8 @@
       "httpMethod": "POST",
       "path": "/community/document/batch-upsert",
       "condition": "",
-      "line": 54,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L54",
+      "line": 59,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L59",
       "service": "community-service"
     },
     {
@@ -1453,7 +1463,7 @@
       "path": "/community/document/getAll",
       "condition": "",
       "line": 19,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L19",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L19",
       "service": "community-service"
     },
     {
@@ -1463,7 +1473,7 @@
       "path": "/community/document/getAllByCommunityId",
       "condition": "",
       "line": 25,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L25",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L25",
       "service": "community-service"
     },
     {
@@ -1473,7 +1483,7 @@
       "path": "/community/document/save",
       "condition": "",
       "line": 43,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L43",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L43",
       "service": "community-service"
     },
     {
@@ -1483,7 +1493,7 @@
       "path": "/community/document/upsert",
       "condition": "",
       "line": 37,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L37",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L37",
       "service": "community-service"
     },
     {
@@ -1492,8 +1502,8 @@
       "httpMethod": "DELETE",
       "path": "/community/document/{id}",
       "condition": "",
-      "line": 49,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L49",
+      "line": 54,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L54",
       "service": "community-service"
     },
     {
@@ -1503,7 +1513,97 @@
       "path": "/community/document/{id}",
       "condition": "",
       "line": 31,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L31",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L31",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentController",
+      "handler": "updateTags",
+      "httpMethod": "PUT",
+      "path": "/community/document/{id}/tags",
+      "condition": "",
+      "line": 49,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentController.java#L49",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "list",
+      "httpMethod": "GET",
+      "path": "/community/document-proposal/document/{id}",
+      "condition": "",
+      "line": 35,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L35",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "fork",
+      "httpMethod": "POST",
+      "path": "/community/document-proposal/document/{id}",
+      "condition": "",
+      "line": 40,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L40",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "settings",
+      "httpMethod": "GET",
+      "path": "/community/document-proposal/document/{id}/settings",
+      "condition": "",
+      "line": 25,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L25",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "settings",
+      "httpMethod": "PUT",
+      "path": "/community/document-proposal/document/{id}/settings",
+      "condition": "",
+      "line": 30,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L30",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "mine",
+      "httpMethod": "GET",
+      "path": "/community/document-proposal/mine",
+      "condition": "",
+      "line": 45,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L45",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "detail",
+      "httpMethod": "GET",
+      "path": "/community/document-proposal/{id}",
+      "condition": "",
+      "line": 50,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L50",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "save",
+      "httpMethod": "PUT",
+      "path": "/community/document-proposal/{id}",
+      "condition": "",
+      "line": 55,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L55",
+      "service": "community-service"
+    },
+    {
+      "controller": "DocumentProposalController",
+      "handler": "review",
+      "httpMethod": "POST",
+      "path": "/community/document-proposal/{id}/review",
+      "condition": "",
+      "line": 60,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/DocumentProposalController.java#L60",
       "service": "community-service"
     },
     {
@@ -1513,7 +1613,7 @@
       "path": "/community/invitation/community",
       "condition": "",
       "line": 20,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/InvitationController.java#L20",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/InvitationController.java#L20",
       "service": "community-service"
     },
     {
@@ -1523,7 +1623,7 @@
       "path": "/community/basis",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1533,7 +1633,7 @@
       "path": "/community/basis/**",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1543,7 +1643,7 @@
       "path": "/community/case",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1553,7 +1653,7 @@
       "path": "/community/case/**",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1563,7 +1663,7 @@
       "path": "/community/post",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1573,7 +1673,7 @@
       "path": "/community/post/**",
       "condition": "",
       "line": 11,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/LegacyDocumentController.java#L11",
       "service": "community-service"
     },
     {
@@ -1583,7 +1683,7 @@
       "path": "/community/message/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L42",
       "service": "community-service"
     },
     {
@@ -1593,7 +1693,7 @@
       "path": "/community/message/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L36",
       "service": "community-service"
     },
     {
@@ -1603,7 +1703,7 @@
       "path": "/community/message/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L18",
       "service": "community-service"
     },
     {
@@ -1613,7 +1713,7 @@
       "path": "/community/message/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L30",
       "service": "community-service"
     },
     {
@@ -1623,7 +1723,17 @@
       "path": "/community/message/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/MessageController.java#L24",
+      "service": "community-service"
+    },
+    {
+      "controller": "OAuthProfileController",
+      "handler": "profile",
+      "httpMethod": "GET",
+      "path": "/community/auth/profile",
+      "condition": "",
+      "line": 13,
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/OAuthProfileController.java#L13",
       "service": "community-service"
     },
     {
@@ -1633,7 +1743,7 @@
       "path": "/community/storage",
       "condition": "",
       "line": 22,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L22",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L22",
       "service": "community-service"
     },
     {
@@ -1643,7 +1753,7 @@
       "path": "/community/storage/read-url",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L18",
       "service": "community-service"
     },
     {
@@ -1653,7 +1763,7 @@
       "path": "/community/storage/read-urls",
       "condition": "",
       "line": 14,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L14",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/StorageController.java#L14",
       "service": "community-service"
     },
     {
@@ -1663,7 +1773,7 @@
       "path": "/community/tagcommunity/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L42",
       "service": "community-service"
     },
     {
@@ -1673,7 +1783,7 @@
       "path": "/community/tagcommunity/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L36",
       "service": "community-service"
     },
     {
@@ -1683,7 +1793,7 @@
       "path": "/community/tagcommunity/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L18",
       "service": "community-service"
     },
     {
@@ -1693,7 +1803,7 @@
       "path": "/community/tagcommunity/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L30",
       "service": "community-service"
     },
     {
@@ -1703,7 +1813,7 @@
       "path": "/community/tagcommunity/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagCommunityController.java#L24",
       "service": "community-service"
     },
     {
@@ -1713,7 +1823,7 @@
       "path": "/community/tag/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L42",
       "service": "community-service"
     },
     {
@@ -1723,7 +1833,7 @@
       "path": "/community/tag/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L36",
       "service": "community-service"
     },
     {
@@ -1733,7 +1843,7 @@
       "path": "/community/tag/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L18",
       "service": "community-service"
     },
     {
@@ -1743,7 +1853,7 @@
       "path": "/community/tag/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L30",
       "service": "community-service"
     },
     {
@@ -1753,7 +1863,7 @@
       "path": "/community/tag/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagController.java#L24",
       "service": "community-service"
     },
     {
@@ -1763,7 +1873,7 @@
       "path": "/community/tagdocument/batch-delete",
       "condition": "",
       "line": 42,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L42",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L42",
       "service": "community-service"
     },
     {
@@ -1773,7 +1883,7 @@
       "path": "/community/tagdocument/batch-upsert",
       "condition": "",
       "line": 36,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L36",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L36",
       "service": "community-service"
     },
     {
@@ -1783,7 +1893,7 @@
       "path": "/community/tagdocument/getAll",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L18",
       "service": "community-service"
     },
     {
@@ -1793,7 +1903,7 @@
       "path": "/community/tagdocument/upsert",
       "condition": "",
       "line": 30,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L30",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L30",
       "service": "community-service"
     },
     {
@@ -1803,7 +1913,7 @@
       "path": "/community/tagdocument/{id}",
       "condition": "",
       "line": 24,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L24",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/community_service/src/main/java/com/alisa/controller/TagDocumentController.java#L24",
       "service": "community-service"
     },
     {
@@ -1813,7 +1923,7 @@
       "path": "/api/users/groups/{username}",
       "condition": "",
       "line": 23,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L23",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L23",
       "service": "transfer-service"
     },
     {
@@ -1823,7 +1933,7 @@
       "path": "/api/users/online",
       "condition": "",
       "line": 18,
-      "source": "https://github.com/future-alisa/ScienceCommunity/blob/d10e11afb91e40a99457b91958a382b4015ef1e9/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L18",
+      "source": "https://github.com/future-alisa/ScienceCommunity/blob/a69bd3169d68581e217d050c767548bc57dc9cb4/science_community/transfer_service/src/main/java/com/alisa/controller/UserController.java#L18",
       "service": "transfer-service"
     }
   ]
