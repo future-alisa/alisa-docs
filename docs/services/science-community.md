@@ -58,6 +58,25 @@ curl -H "Authorization: Bearer $ACCESS_TOKEN"   'https://alisa.vip.cpolar.cn/sci
 
 资源字段、创建/更新请求体与返回模型以 DTO 为准，不自动宣称支持 Microsoft Graph 的 scope 名称、OData 查询或统一分页。文件读写对接见 [存储模块](/operations/storage)，关系数据见 [数据模块](/operations/data)。
 
+## 文档修改提案与标签
+
+以下路径相对于社区 HTTP API 根地址 `/science/community-api`。
+
+| 操作 | 请求 | 权限与请求体 |
+| --- | --- | --- |
+| 查看贡献设置 | `GET /document-proposal/document/{id}/settings` | 公开，返回 `canManage` 和 `canPropose` |
+| 保存授权说明 | `PUT /document-proposal/document/{id}/settings` | 作者或社区管理员，提交 `{license}` |
+| 查看文档提案 | `GET /document-proposal/document/{id}` | 未公开提案按身份和审阅权限筛选 |
+| 创建私有副本 | `POST /document-proposal/document/{id}` | 社区成员 |
+| 查看我的提案 | `GET /document-proposal/mine` | 登录用户 |
+| 查看提案详情 | `GET /document-proposal/{id}` | 公开合并记录或有权限的用户 |
+| 保存或提交提案 | `PUT /document-proposal/{id}` | 提案作者，提交 `{revision, content, summary, submit}` |
+| 审阅提案 | `POST /document-proposal/{id}/review` | 作者或社区管理员审阅他人提案，提交 `{revision, action, note}`，action 为 `merge`、`return` 或 `close` |
+| 更新社区标签 | `PUT /community/{id}/tags` | 社区管理员，提交标签字符串数组 |
+| 更新文档标签 | `PUT /document/{id}/tags` | 作者或社区管理员，提交标签字符串数组 |
+
+写入还要求账号具有科学社区对应的 Alisa 租户写权限。页面能显示「合并修改」时，提交仍可能因租户权限返回 403。遇到「请加入社区租户后再修改内容」，由租户管理员确认当前账号已加入且成员资格生效，再重试。
+
 ## 直接访问
 
 | 用途 | 地址 | 访问要求 |
