@@ -79,7 +79,7 @@ spec:
             - --context=dir:///workspace/runtime
             - --dockerfile=Dockerfile
             - --destination=registry.kind.internal:5000/alisa-docs:src-cdaa7f7d519d
-            - --build-arg=RUNTIME_IMAGE=public.ecr.aws/nginx/nginx-unprivileged@sha256:44e74ca483234093081138b6d7b6f561d55557756a2deefc3a5056148defeb99
+            - --build-arg=RUNTIME_IMAGE=registry.kind.internal:5000/alisa-docs:src-0d67de2ff12b
             - --push-retry=3
             - --skip-tls-verify-registry=registry.kind.internal:5000
           volumeMounts:
