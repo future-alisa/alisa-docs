@@ -14,7 +14,7 @@ spec:
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: alisa-docs-build-cdaa7f7d519d
+  name: alisa-docs-build-b14d83ed8262
   namespace: alisa-infra
   annotations:
     argocd.argoproj.io/hook: Sync
@@ -40,7 +40,7 @@ spec:
               tar -xzf /tmp/source.tar.gz -C /workspace/source --strip-components=1
           env:
             - name: SOURCE_REVISION
-              value: "cdaa7f7d519df4b902478d77ca26b346bd5641bc"
+              value: "b14d83ed8262f767cf047ee25cd52054cc5497a0"
           volumeMounts:
             - name: workspace
               mountPath: /workspace
@@ -78,8 +78,8 @@ spec:
           args:
             - --context=dir:///workspace/runtime
             - --dockerfile=Dockerfile
-            - --destination=registry.kind.internal:5000/alisa-docs:src-cdaa7f7d519d
-            - --build-arg=RUNTIME_IMAGE=registry.kind.internal:5000/alisa-docs:src-0d67de2ff12b
+            - --destination=registry.kind.internal:5000/alisa-docs:src-b14d83ed8262
+            - --build-arg=RUNTIME_IMAGE=registry.kind.internal:5000/alisa-docs:src-cdaa7f7d519d
             - --push-retry=3
             - --skip-tls-verify-registry=registry.kind.internal:5000
           volumeMounts:
