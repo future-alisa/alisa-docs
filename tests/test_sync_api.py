@@ -46,6 +46,17 @@ public class RealController {
         self.assertEqual(rows[0]['path'], '/channel/{channelId}/messages')
         self.assertEqual(rows[0]['handler'], 'messages')
 
+    def test_local_path_constant_and_package_private_handler(self):
+        source = '''
+@RestController
+class AccountPages {
+ static final String BASE = "/oauth/account";
+ @GetMapping(BASE) String page() { return ""; }
+ @PostMapping(BASE + "/setup") ResponseEntity<Void> setup() { return null; }
+}'''
+        self.assertEqual([(r['path'], r['handler']) for r in parse(source)],
+                         [('/oauth/account', 'page'), ('/oauth/account/setup', 'setup')])
+
     def test_condition_and_path_attribute(self):
         source = '''
 @RestController
