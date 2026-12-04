@@ -19,7 +19,7 @@ spec:
         - name: alisa-docs-registry-auth
       containers:
         - name: docs
-          image: registry.kind.internal:5000/alisa-docs:src-18a995fbfd62
+          image: registry.kind.internal:5000/alisa-docs:src-0f04f0904131
           ports:
             - name: http
               containerPort: 8080
