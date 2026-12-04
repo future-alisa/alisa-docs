@@ -40,6 +40,16 @@ curl --fail-with-body 'https://alisa.vip.cpolar.cn/admin/auth/oauth2/token' \
 
 如果同一个客户端在旧刷新令牌的原有效期内再次提交已被轮换的令牌，服务会撤销该授权链的当前令牌。用户主动撤销委托后，现有访问令牌和刷新令牌也会失效。收到 `invalid_grant` 时，客户端清除该授权的凭据，并提示用户重新授权。Admin 的应用详情会显示应用以谁的身份操作、能否续期，以及应用获批的权限。
 
+## 账号两步验证
+
+启用后，登录 [Alisa 账号安全](https://alisa.vip.cpolar.cn/admin/auth/oauth/account/security)，选择绑定身份验证器。验证密码后，在 Microsoft Authenticator 中添加「其他账户」，扫描 Alisa 的二维码，再输入 6 位动态码完成绑定。再次通过统一登录登录时，密码验证成功后需输入新的动态码。关闭两步验证需要当前密码和动态码。Admin 登录表单也接受动态验证码，直接调用账号登录 API 的客户端可传入 `totpCode`。
+
+## 个人访问令牌
+
+启用后，在 [个人访问令牌](https://alisa.vip.cpolar.cn/admin/auth/oauth/account/tokens) 为自己的脚本和 CLI 创建令牌。填写名称，选择应用、租户和所需 scope，设置到期日期。到期时间为所选日期的 UTC 00:00。创建时需要再次验证账号密码，已绑定两步验证的账号还需输入动态码。
+
+令牌明文只显示一次。调用支持 OAuth Bearer token 的业务接口时发送 `Authorization: Bearer alisa_pat_…`。服务继续检查令牌的应用、租户、有效期、scope，以及账号当前的资源权限。在令牌列表撤销后立即停止验证通过。个人令牌到期后需要重新创建。需要为第三方应用授权时，继续使用 OAuth 授权码流程。
+
 ## 应用联调
 
 | 应用 | 回调 | 最小读取 scope | 建议验证 |

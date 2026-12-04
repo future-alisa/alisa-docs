@@ -82,20 +82,21 @@ def split_arguments(args):
     return result
 
 
-def paths_from(args):
+def paths_from(args, constants):
     expression = None
     for i, part in enumerate(split_arguments(args)):
         named = re.match(r'^(value|path)\s*=\s*([\s\S]+)$', part)
         if named:
             expression = named.group(2)
             break
-        if i == 0 and part.startswith(('"', '{')):
+        if i == 0 and part and '=' not in part:
             expression = part
             break
-        if i == 0 and part and '=' not in part:
-            raise ValueError('Non-literal mapping path requires an explicit parser rule: ' + part)
     if expression is None:
         return ['']
+    reference = re.fullmatch(r'([A-Z][A-Z_0-9]*)(?:\s*\+\s*("(?:\\.|[^"\\])*"))?', expression)
+    if reference and reference.group(1) in constants:
+        return [constants[reference.group(1)] + (json.loads(reference.group(2)) if reference.group(2) else '')]
     rest = STRING.sub('', expression)
     if re.sub(r'[\s{},]', '', rest):
         raise ValueError('Non-literal mapping path requires an explicit parser rule: ' + expression)
@@ -143,12 +144,17 @@ def parse_controller(source, context=''):
     for char in masked:
         depths.append(depth)
         depth += (char == '{') - (char == '}')
+    constants = {
+        match[1]: json.loads(match[2])
+        for match in re.finditer(r'\bstatic\s+final\s+String\s+([A-Z][A-Z_0-9]*)\s*=\s*("(?:\\.|[^"\\])*")\s*;', clean)
+        if depths[match.start()] == 1 and masked[match.start()] == 's'
+    }
     class_mappings = [m for m in MAPPING.finditer(clean[:declaration.start()]) if masked[m.start()] == '@']
     base_paths, class_verbs = [''], ['ANY']
     if class_mappings:
         mapping = class_mappings[-1]
         args, _ = arguments(clean, mapping.end())
-        base_paths = paths_from(args)
+        base_paths = paths_from(args, constants)
         class_verbs = verbs_from(mapping.group(1), args)
     condition = controller_condition(prefix)
     rows = []
@@ -156,13 +162,15 @@ def parse_controller(source, context=''):
         if masked[mapping.start()] != '@' or depths[mapping.start()] != 1:
             continue
         args, end = arguments(clean, mapping.end())
-        signature = re.search(r'\b(?:public|protected|private)\b[^;{}]*?\b(\w+)\s*\(', masked[end:])
+        signature = re.match(r'\s*(?:(?:public|protected|private|static|final)\s+)*[\w.$<>?,\[\]\s]+?\s+(\w+)\s*\(', masked[end:])
+        if not signature:
+            signature = re.search(r'\b(?:public|protected|private)\b[^;{}]*?\b(\w+)\s*\(', masked[end:])
         if not signature:
             raise ValueError('Cannot identify method after mapping in ' + declaration.group(1))
         verbs = verbs_from(mapping.group(1), args)
         if class_verbs != ['ANY']:
             verbs = class_verbs if verbs == ['ANY'] else sorted(set(verbs) & set(class_verbs))
-        for base, path, verb in itertools.product(base_paths, paths_from(args), verbs):
+        for base, path, verb in itertools.product(base_paths, paths_from(args, constants), verbs):
             rows.append({'controller': declaration.group(1), 'handler': signature.group(1),
                          'httpMethod': verb, 'path': join_path(context, base, path),
                          'condition': condition, 'line': clean.count('\n', 0, mapping.start()) + 1})
