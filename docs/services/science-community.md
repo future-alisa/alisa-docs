@@ -18,10 +18,11 @@
 
 | 资源 | HTTP 请求（完整 URL） | 访问说明 |
 | --- | --- | --- |
-| 社区 | `GET https://alisa.vip.cpolar.cn/science/community-api/community/getAll` | 本次验证公开列表可达 |
-| 我的社区 | `GET https://alisa.vip.cpolar.cn/science/community-api/community/getAllByUser` | 用户身份与业务权限 |
+| 社区 | `GET https://alisa.vip.cpolar.cn/science/community-api/community/getAll` | 匿名可访问，只返回公开社区 |
+| 我的社区 | `GET https://alisa.vip.cpolar.cn/science/community-api/community/getAllByUser` | 返回当前用户已加入的公开和私有社区 |
 | 当前社区访问能力 | `GET https://alisa.vip.cpolar.cn/science/community-api/communityuser/access?communityId={communityId}` | 用于取得当前用户的社区角色/能力，不能由前端自填角色 |
-| 资料文档 | `GET https://alisa.vip.cpolar.cn/science/community-api/document/getAllByCommunityId?communityId={communityId}` | 成员/可见性与实际资源权限 |
+| 更新社区可见性 | `PUT https://alisa.vip.cpolar.cn/science/community-api/community/{id}/visibility` | 拥有者或管理员，可传 `{"visibility":"public"}` 或 `{"visibility":"private"}` |
+| 资料文档 | `GET https://alisa.vip.cpolar.cn/science/community-api/document/getAllByCommunityId?communityId={communityId}` | 公开社区可匿名阅读，私有社区仅成员可读 |
 | 频道 | `GET https://alisa.vip.cpolar.cn/science/community-api/channel/getAllByCommunityId?communityId={communityId}` | 社区成员与频道能力 |
 | 频道讨论记录 | `GET https://alisa.vip.cpolar.cn/science/community-api/channel/{channelId}/messages` | 持久化讨论与频道访问检查 |
 | 文件上传 | `POST https://alisa.vip.cpolar.cn/science/community-api/storage` | multipart file、用途与大小检查，服务端连接对象存储 |
@@ -38,6 +39,14 @@
 第三方使用自己的应用登记和用户令牌，调用 `/science/community-api` 下的接口。读取用 `science-community:community:read`，写入用 `science-community:community:write`。服务端同时检查租户资源权限及社区角色。可以先调用 `GET /science/community-api/auth/profile` 验证令牌对应的身份，再测试自己的社区列表。公开社区列表可匿名访问。旧 transfer 聊天链路需独立验证。
 
 Web 从 `science-oauth-web` 读取 `ALISA_OAUTH_ISSUER`、`ALISA_OAUTH_CLIENT_ID`、`ALISA_OAUTH_REDIRECT_URI` 和 `ALISA_OAUTH_SCOPES`。社区后端从服务端配置读取 issuer、introspection 和资源判定地址，以及验证凭据。变量名及部署示例见 [网站部署说明](https://github.com/future-alisa/ScienceCommunity/tree/main/App#readme)；通用步骤见 [OAuth2 接入与联调](/operations/oauth2)。
+
+## 公开和私有社区
+
+创建社区时可传 `visibility` 为 `public` 或 `private`，省略时默认为公开。已有社区在迁移后保持公开。
+
+公开社区出现在发现与标签列表，满足现有租户写入权限的登录用户可自行加入。私有社区仅成员可访问，拥有者和管理员可在「我的社区」直接添加现有用户。成员通过「我的社区」进入私有社区。私有社区直链对非成员返回 404，非成员自行加入返回 403。切换可见性会保留已有成员。
+
+拥有者和管理员可在「我的社区 → 社区可见性」切换。由公开改为私有后，已签发的对象存储链接在各自的到期时间前仍可使用。
 
 ## 权限与请求示例
 
