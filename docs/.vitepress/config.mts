@@ -36,6 +36,7 @@ export default defineConfig({
         { text: 'SmallOKR API', link: '/services/smallokr' },
         { text: 'Science Community API 与应用', link: '/services/science-community' },
         { text: '平台门户与管理后台', link: '/services/portal' },
+        { text: 'Lucid（清醒）', link: '/services/lucid' },
         { text: 'API 入口与覆盖范围', link: '/api/' },
         { text: '统一账号与授权', link: '/api/generated/account' }
       ] },
