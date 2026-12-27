@@ -124,5 +124,14 @@
       "/docs/**"
     ],
     "doc": "/services/deployed"
+  },
+  {
+    "name": "lucid",
+    "title": "Lucid（清醒）",
+    "project": "Lucid",
+    "port": 1420,
+    "description": "本地事务记录、轨迹回顾和每日觉察，支持 WebDAV 同步。端口仅用于本地开发。",
+    "paths": ["/"],
+    "doc": "/services/lucid"
   }
 ]
