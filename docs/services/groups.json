@@ -110,5 +110,18 @@
       "alisa-docs"
     ],
     "status": "已部署"
+  },
+  {
+    "name": "lucid",
+    "title": "Lucid（清醒）",
+    "project": "Lucid",
+    "port": 1420,
+    "description": "记录事务、回顾变化轨迹与每日觉察，支持本地存储和 WebDAV 同步。",
+    "paths": [
+      "https://alisa.vip.cpolar.cn/docs/services/lucid"
+    ],
+    "doc": "/services/lucid",
+    "services": ["lucid"],
+    "status": "本地客户端"
   }
 ]
