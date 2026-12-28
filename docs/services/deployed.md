@@ -17,7 +17,7 @@
 | science-community | science-community | community | 社区、资料、成员、频道讨论，浏览器经 `/science/community-api/**` 访问 |
 | science-community | science-community | transfer | 聊天与在线状态，客户端连接 `/science-chat/ws` |
 
-SmallOKR 的 `target-service`、`todo-service`、`trace-service` 在源码和网关路由目录中，但本次 Argo CD 核验未发现对应 Deployment。不要把 Nacos 中存在一条路由等同于后端已部署。
+SmallOKR 的目标、待办与跟踪服务已部署。已验证成员登录、选择空间和读取目标与待办。详见 [SmallOKR API](/services/smallokr)。
 
 ## 用户站、管理后台和 API
 
