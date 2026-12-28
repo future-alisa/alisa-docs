@@ -123,5 +123,20 @@
     "doc": "/services/lucid",
     "services": ["lucid"],
     "status": "本地客户端"
+  },
+  {
+    "name": "nodeweave",
+    "title": "NodeWeave（虚拟组网）",
+    "project": "NodeWeave",
+    "port": 9443,
+    "description": "通过邀请码组建 P2P 网络，支持虚拟 DNS、子网路由、双向测速与文件传输。9443 为自托管示例端口。",
+    "paths": [
+      "https://alisa.vip.cpolar.cn/docs/services/nodeweave"
+    ],
+    "doc": "/services/nodeweave",
+    "services": [
+      "nodeweave"
+    ],
+    "status": "自托管"
   }
 ]

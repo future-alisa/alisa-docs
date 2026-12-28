@@ -133,5 +133,16 @@
     "description": "本地事务记录、轨迹回顾和每日觉察，支持 WebDAV 同步。端口仅用于本地开发。",
     "paths": ["/"],
     "doc": "/services/lucid"
+  },
+  {
+    "name": "nodeweave",
+    "title": "NodeWeave（虚拟组网）",
+    "project": "NodeWeave",
+    "port": 9443,
+    "description": "通过邀请码组建 P2P 网络，支持虚拟 DNS、子网路由、双向测速与文件传输。9443 为自托管示例端口。",
+    "paths": [
+      "/admin/"
+    ],
+    "doc": "/services/nodeweave"
   }
 ]
